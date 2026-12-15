@@ -28,7 +28,7 @@
 
 ## Monthly Summary
 
-### Month 
+### Month 8 - November 2026
 
 **Period:** Nov 1 – Nov 30, 2026
 
@@ -39,6 +39,15 @@
 **PRs reviewed / merged:** Closed 1336 and Reopened 1499
 **Docs updated:** cardano-cli README.md
 
+### Status badge:
+
+cardano-cli:
+
+[![Haskell CI](https://github.com/SuganyaAK/cardano-cli/actions/workflows/haskell.yml/badge.svg)](https://github.com/SuganyaAK/cardano-cli/actions/workflows/haskell.yml)
+
+cardano-api :  
+
+[![Haskell CI](https://github.com/SuganyaAK/cardano-api/actions/workflows/haskell.yml/badge.svg)](https://github.com/SuganyaAK/cardano-api/actions/workflows/haskell.yml)
 
 **Notes for self-assessment and work to be done:**
 
@@ -46,7 +55,7 @@
 
 ---
 
-### Month 6 - October 2026 - Second set of tasks
+### Month 7 - October 2026 - Second set of tasks
 
 **Period:** Oct 19 – Oct 31, 2026
 
